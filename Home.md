@@ -1,5 +1,7 @@
 ### Project Cold Case
-*put logline here*
+*The past holds secrets*
+
+You're an investigator surveying a murder scene of personal interest. Upon clicking the button on a strange machine you are sent 8 days in the past before the murder occurred. You may interact with the scene three times--moving a chair, removing a knife, etc.-- before you are thrown back to the present. Something's different, however. Keep returning to the past to manipulate the scene for clues on the murder and find that you are more connected to this case than you expected.
 
 ## Team & Roles
 - Trey Poling is the lead designer of this project. This ranges from designing puzzles to level design. Although this project has no producer role, Trey will take a larger role in production-based decisions.
