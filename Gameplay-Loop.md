@@ -1,4 +1,9 @@
+**Core gameplay loop**: Using [time travel](https://github.com/treyman25/Project-Cold-Case/wiki/Time-Travel-Mechanic), player switches between the past and the present. The player switches to the past to test a lead and will be given new information upon switching to the present.
 
+## Interaction Phase
+The Interaction Phase occurs in the past before the murder. The purpose of this phase is to test leads and memorize the scenery. During this phase, players can [interact](https://github.com/treyman25/Project-Cold-Case/wiki/Movement-&-Interaction) with objects. This differs from the Observation Phase where interacting would tarnish the crime The results of most of the player's tests will be revealed during the Observation Phase, however, a few are revealed immediately, such as the opening of a safe and reading the documents inside.
+
+## Observation Phase
 
 ## Investigative Design Principle
 **Investigative Design Principle**: Information is revealed through the aftermath of actions, not the immediate results. 
