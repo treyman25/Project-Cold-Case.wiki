@@ -1,6 +1,4 @@
-Welcome to the Project Cold Case wiki. This is a hosting place for the Game Design Docs.
-
-Tagline: 
+# Project Cold Case
 
 ## Team & Roles
 - Trey Poling is the lead designer of this project. This ranges from designing puzzles to level design. Although this project has no producer role, Trey will take a larger role in production-based decisions.
