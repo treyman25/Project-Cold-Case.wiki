@@ -6,4 +6,4 @@ Present time is 8 days after the murder and, as a result, an initial investigati
 Past time takes place before the murder. No characters are at home, but the apartment is noticeably different--objects are missing in the present that are found in the past, all crime tape is missing, and there is a distinct lack of blood. To differentiate the two times, the past takes place during the daytime.
 
 ## Objects in the level
-What specifically is included in the level is to be determined. Since the game's progression is based on many interconnected leads it will take considerable time to make any final decisions for this aspect of design. For a better idea of the level's content, refer to the [story]().
+What specifically is included in the level is to be determined. Since the game's progression is based on many interconnected leads it will take considerable time to make any final decisions for this aspect of design. For a better idea of the level's content, refer to the [story](https://github.com/treyman25/Project-Cold-Case/wiki/Story).
