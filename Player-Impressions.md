@@ -1,1 +1,1 @@
-*placeholder text*
+*placeholder text: this covers the bullet "What is the player supposed to feel? How does that change throughout the game?" in the assignment*
