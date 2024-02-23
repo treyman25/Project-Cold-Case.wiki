@@ -1,3 +1,5 @@
+*placeholder text: this covers the bullet "What will the game and its characters (if any) look like?" in the assignment*
+
 ## Hunter Shields (protagonist)
 *sample text*
 
