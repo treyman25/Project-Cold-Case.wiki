@@ -1,3 +1,4 @@
+### Movement
 The player must be able to move to an object to interact with it, so he must be able to walk. Movement is based on that of graphic adventure games. Clicking on an object, you will walk up to it and be presented with interaction options. You can also click on a section of the floor to walk to that spot. If the player clicks an inaccessible spot, such as outside the house, they will stay still. For simplicity, there is no option to run.
 
 ### Interaction
