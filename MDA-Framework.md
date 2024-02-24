@@ -1,5 +1,5 @@
 | Aesthetics | Dynamics | Mechanics |
 |-----|-----|-----|
-| Intrigue | placeholder text | placeholder text |
+| Curiosity | placeholder text | placeholder text |
 | Fantasy | placeholder text | placeholder text |
-| Exploration | placeholder text | placeholder text |
+| Narrative | placeholder text | placeholder text |
