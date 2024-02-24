@@ -17,7 +17,7 @@ Story & Art
 - [Sound Design](https://github.com/treyman25/Project-Cold-Case/wiki/Sound-&-Music)
 
 Design
-- [Design Principles](https://github.com/treyman25/Project-Cold-Case/wiki/Design-Principles)
 - [MDA](https://github.com/treyman25/Project-Cold-Case/wiki/MDA-Framework)
+- [Design Principles](https://github.com/treyman25/Project-Cold-Case/wiki/Design-Principles)
 - [Player Impressions](https://github.com/treyman25/Project-Cold-Case/wiki/Player-Impressions)
 <br/>
