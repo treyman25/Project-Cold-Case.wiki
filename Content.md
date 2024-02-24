@@ -8,13 +8,13 @@
 
 ## Narrative
 1. Detailed [narrative](https://github.com/treyman25/Project-Cold-Case/wiki/Story) involved with the game's plot
-2. Character monologues for interesting moments or specific objects
-3. Dialogue with [lead detective](https://github.com/treyman25/Project-Cold-Case/wiki/Characters#adam-davis-lead-detective) and triggers for dialogue choices
+2. [Character monologues](https://github.com/treyman25/Project-Cold-Case/wiki/Movement-&-Interaction#monologue--dialogue) for interesting moments or specific objects
+3. Dialogue with lead detective and triggers for dialogue choices
 4. Documents in-game of case files and research notes
 
 ## Art
-1. Detailed apartment background with past and present versions (day and night lighting respectively)
-2. Sprites for interactable objects and variants based on interactions
+1. Detailed house background with past and present versions (day and night lighting respectively)
+2. Sprites for [interactable objects](https://github.com/treyman25/Project-Cold-Case/wiki/Movement-&-Interaction#interaction) and variants based on interactions
 3. Player animations (including but not limited to walking, interaction/grab, and thinking)
 4. HUD and menu elements
 5. Time travel transition effect
