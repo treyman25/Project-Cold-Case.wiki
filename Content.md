@@ -8,7 +8,7 @@
 
 ## Narrative
 1. Detailed [narrative](https://github.com/treyman25/Project-Cold-Case/wiki/Story) involved with the game's plot
-2. [Character monologues](https://github.com/treyman25/Project-Cold-Case/wiki/Movement-&-Interaction#monologue--dialogue) for interesting moments or specific objects
+2. [Character monologues](https://github.com/treyman25/Project-Cold-Case/wiki/Monologue-&-Dialogue) for interesting moments or specific objects
 3. Dialogue with lead detective and triggers for dialogue choices
 4. Documents in-game of case files and research notes
 
