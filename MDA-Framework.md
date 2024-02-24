@@ -1,1 +1,3 @@
-*placeholder text: this section covers the bullet "What kind of mechanics, dynamics and aesthetics can I expect from this game?" in the assignement*
+| Aesthetics | Dynamics | Mechanics |
+|-----|-----|-----|
+| text | text | text |
