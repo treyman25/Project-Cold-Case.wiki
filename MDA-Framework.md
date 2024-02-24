@@ -1,3 +1,6 @@
 | Aesthetics | Dynamics | Mechanics |
 |-----|-----|-----|
-| text | text | text |
+| placeholder text | placeholder text | placeholder text |
+|-----|-----|-----|
+| placeholder text | placeholder text | placeholder text |
+|-----|-----|-----|
