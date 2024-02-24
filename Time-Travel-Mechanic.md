@@ -5,4 +5,4 @@ The player may switch from the present to the past by interacting with the stran
 
 There are some odd cases which would affect scope dramatically if not addressed:
 1. Players cannot carry items with them from the past to the present or vice versa. They will switch to the past with nothing on their person and held items will drop to the ground when switching to the present.
-2. The protagonist will not acknowledge the time traveling with other characters. Managing scope with this mechanic is bound to create ludo-narrative dissonance. Design excuses will be employed. For example, the protagonist will acknowledge that he cannot leave a note in the past because it could create a paradox.
+2. The protagonist will not acknowledge the time traveling with other characters. Managing scope with this mechanic is bound to create ludo-narrative dissonance, and as such, design excuses will be employed. For example, the protagonist will acknowledge that he cannot leave a note in the past because it could create a paradox.
