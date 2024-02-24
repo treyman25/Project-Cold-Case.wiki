@@ -1,6 +1,5 @@
 | Aesthetics | Dynamics | Mechanics |
 |-----|-----|-----|
-| Investigation | placeholder text | placeholder text |
+| Intrigue | placeholder text | placeholder text |
 | Fantasy | placeholder text | placeholder text |
-| placeholder text | placeholder text | placeholder text |
-| placeholder text | placeholder text | placeholder text |
+| Exploration | placeholder text | placeholder text |
