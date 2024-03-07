@@ -10,11 +10,11 @@ If the player moves the knife to a hidden location, then this will affect the de
 1. Hiding the knife will result in a different death (likely strangling).
 2. If the knife is not hidden, it will appear next to the dead body (in front of the time machine)
 
-### Looking
+### Inspecting
 Looking at the knife triggers a simple monologue about the knife being the murder weapon.
 Example dialogue: "This must be the knife which killed the victim. This murder is less premeditated than I thought."
 
 ```
-isLookable = true
+isInspectable = true
 isMoveable = true
 ```
