@@ -7,7 +7,7 @@ Gameplay
 - [Gameplay Loop](https://github.com/treyman25/Project-Cold-Case/wiki/Gameplay-Loop)
 - [Time Traveling Mechanic](https://github.com/treyman25/Project-Cold-Case/wiki/Time-Travel-Mechanic)
 - [Movement & Interaction](https://github.com/treyman25/Project-Cold-Case/wiki/Movement-&-Interaction)
-- [Mechanical progression](mechanical-Progression)
+- [Mechanical Progression](mechanical-Progression)
 - [Monologue & Diologue](https://github.com/treyman25/Project-Cold-Case/wiki/Monologue-&-Dialogue)
 - [Level Design](https://github.com/treyman25/Project-Cold-Case/wiki/Level-Design)
 
