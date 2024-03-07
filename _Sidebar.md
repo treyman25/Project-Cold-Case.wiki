@@ -25,5 +25,5 @@ Objects
 - [Knife](Knife)
 - [Cheese](Cheese)
 - [Mouse Trap](mouse-trap)
-- [Time machine](time-machine)
+- [Strange Machine](strange-machine) (time machine)
 <br/>
