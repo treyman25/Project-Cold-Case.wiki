@@ -13,12 +13,12 @@ The mouse trap appears in the same location in the present as moved in the past.
 2. If the mouse trap is enabled off the ground, in the present the cheese will mold
 3. If the mouse trap is unenabled it will have no changes between the past and the present.
 
-### Looking
+### Inspecting
 Looking will result in Hunter making an observation about its presence.
 For example: "Alex must have a rat problem."
 
 ```
-isLookable = true
+isInspectable = true
 isMoveable = true
 isBreakable = false
 ```
