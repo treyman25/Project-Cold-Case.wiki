@@ -26,4 +26,5 @@ Objects
 - [Cheese](Cheese)
 - [Mousetrap](mousetrap)
 - [Strange Machine](strange-machine) (time machine)
+- [Mousetrap Sequence](mousetrap-sequence)
 <br/>
