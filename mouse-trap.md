@@ -1,4 +1,4 @@
-The cheese is used in collaboration with the [mouse trap](mouse-trap) to fix the time machine.
+The [mouse trap](mouse-trap) is used to fix the time machine. It becomes enabled when [cheese](cheese) is moved onto it.
 
 ### Assets
 1. Enabled mouse trap
