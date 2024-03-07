@@ -1,3 +1,3 @@
 ## Assets
-1. Regular machine
-2. Machine w/ chewed wired
+1. Regular time machine
+2. Time machine w/ chewed wired
