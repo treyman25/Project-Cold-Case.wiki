@@ -1,0 +1,24 @@
+The cheese is used in collaboration with the [mouse trap](mouse-trap) to fix the time machine.
+
+### Assets
+1. Enabled mouse trap
+2. Enabled mouse trap w/ mold
+3. Unenabled mouse trap
+4. Unenabled mouse trap w/ dead mouse
+
+## Interactions
+### Moving
+The mouse trap appears in the same location in the present as moved in the past.
+1. If the mouse trap is enabled on the ground, in the present it will become un-enabled and a dead rat will appear next to it.
+2. If the mouse trap is enabled off the ground, in the present the cheese will mold
+3. If the mouse trap is unenabled it will have no changes between the past and the present.
+
+### Looking
+Looking will result in Hunter making an observation about its presence.
+For example: "Alex must have a rat problem."
+
+```
+isLookable = true
+isMoveable = true
+isBreakable = false
+```
