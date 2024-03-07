@@ -8,7 +8,8 @@ The cheese is used in collaboration with the [mouse trap](mouse-trap) to fix the
 ### Moving
 Moving the cheese will make it susceptible to molding.
 1. Moving the cheese to the [mouse trap](mouse-trap) will enable the mouse trap.
-2. Moving the cheese outside of the fridge will cause it to be moldy in the present.
+2. If the cheese is placed on the ground, it will not appear in the present (it is eaten)
+3. If the cheese is placed off the ground, it appears moldy at the spot in the present.
 
 ```
 isLookable = false
