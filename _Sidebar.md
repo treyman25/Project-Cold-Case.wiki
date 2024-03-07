@@ -24,6 +24,6 @@ Design
 Objects
 - [Knife](Knife)
 - [Cheese](Cheese)
-- [Mouse Trap](mouse-trap)
+- [Mousetrap](mousetrap)
 - [Strange Machine](strange-machine) (time machine)
 <br/>
