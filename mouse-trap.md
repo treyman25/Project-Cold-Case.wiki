@@ -9,7 +9,7 @@ The [mouse trap](mouse-trap) is used to fix the time machine. It becomes enabled
 ## Interactions
 ### Moving
 The mouse trap appears in the same location in the present as moved in the past.
-1. If the mouse trap is enabled on the ground, in the present it will become un-enabled and a dead rat will appear next to it.
+1. If the mouse trap is enabled on the ground, in the present it will become un-enabled and a dead rat will appear next to it. The [time machine](time-machine) will now be fixed in the present.
 2. If the mouse trap is enabled off the ground, in the present the cheese will mold
 3. If the mouse trap is unenabled it will have no changes between the past and the present.
 
