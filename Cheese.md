@@ -1,4 +1,4 @@
-The cheese is used in collaboration with the [mouse trap](mouse-trap) to fix the time machine.
+The cheese is used in collaboration with the [mouse trap](mouse-trap) to fix the [time machine](time-machine).
 
 ### Assets
 1. Regular cheese
