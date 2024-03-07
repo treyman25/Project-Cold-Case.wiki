@@ -20,4 +20,10 @@ Design
 - [MDA](https://github.com/treyman25/Project-Cold-Case/wiki/MDA-Framework)
 - [Design Principles](https://github.com/treyman25/Project-Cold-Case/wiki/Design-Principles)
 - [Player Impressions](https://github.com/treyman25/Project-Cold-Case/wiki/Player-Impressions)
+
+Objects
+- [Knife](Knife)
+- [Cheese](Cheese)
+- [Mouse Trap](mouse-trap)
+- [Time machine](time-machine)
 <br/>
