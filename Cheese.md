@@ -12,7 +12,7 @@ Moving the cheese will make it susceptible to molding.
 3. If the cheese is placed off the ground, it appears moldy at the spot in the present.
 
 ```
-isLookable = false
+isInspectable = false
 isMoveable = true
 isBreakable = false
 ```
