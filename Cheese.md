@@ -13,6 +13,7 @@ Moving the cheese will make it susceptible to molding.
 
 ```
 isInspectable = false
+isInteractable = false
 isMoveable = true
 isBreakable = false
 ```
