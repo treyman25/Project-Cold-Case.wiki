@@ -4,7 +4,9 @@ New Pages
 - [Mousetrap Sequence](mousetrap-sequence)
 - [Cheese](Cheese)
 - [Mousetrap](mousetrap)
-- [Strange Machine](strange-machine) (time machine)
+- [Strange Machine](strange-machine)
+
+***
 
 Overview
 - [Home](https://github.com/treyman25/Project-Cold-Case/wiki)
