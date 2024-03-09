@@ -17,7 +17,6 @@ Example dialogue: "This must be the knife which killed the victim. This murder i
 ```
 objectID = 2
 isInspectable = true
-isInteracable = false
 isMoveable = true
 isBreakable = false
 ```
