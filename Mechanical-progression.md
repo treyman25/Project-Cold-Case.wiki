@@ -10,8 +10,8 @@ Example:
 ### Inspect (no interaction cost)
 Inspect is a generic word for the player character to look at an item and give a short [monologue](monologue-&-dialogue). If the object can't be described well with words, such as a newspaper, an overlay appears on the screen.
 
-### Interaction (general term)
-This is a generalized term for interacting with a single object. For example, rather than adding "button press" as an interaction for the [strange machine](strange-machine), it can simply be "interactable."
+### Generalized interaction
+Certain objects will require a very specific interaction which will not necessitate modular systems. The player's first interaction in the game is an example--pressing the button on the [strange-machine](strange-machine) to be sent to the past; when clicking the strange machine an option titled "press button" will appear.
 
 ## Second stage
 After completing the [mousetrap sequence](mousetrap-sequence), the player gains the second stage of interactions.
