@@ -19,6 +19,7 @@ For example: "Alex must have a rat problem."
 
 ```
 isInspectable = true
+isInteractable = false
 isMoveable = true
 isBreakable = false
 ```
