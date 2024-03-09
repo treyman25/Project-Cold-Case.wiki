@@ -18,6 +18,7 @@ Looking will result in Hunter making an observation about its presence.
 For example: "Alex must have a rat problem."
 
 ```
+objectID = 4
 isInspectable = true
 isInteractable = false
 isMoveable = true
