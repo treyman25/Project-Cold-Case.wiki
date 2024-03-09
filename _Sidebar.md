@@ -1,4 +1,4 @@
-#### New Pages
+### New Pages
 - [Mechanical Progression](mechanical-progression)
 - [Knife](Knife)
 - [Mousetrap Sequence](mousetrap-sequence)
@@ -8,6 +8,7 @@
 
 ***
 
+### Index
 Overview
 - [Home](https://github.com/treyman25/Project-Cold-Case/wiki)
 - [Content](https://github.com/treyman25/Project-Cold-Case/wiki/Content)
