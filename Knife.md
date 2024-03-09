@@ -15,6 +15,7 @@ Looking at the knife triggers a simple monologue about the knife being the murde
 Example dialogue: "This must be the knife which killed the victim. This murder is less premeditated than I thought."
 
 ```
+objectID = 2
 isInspectable = true
 isInteracable = false
 isMoveable = true
