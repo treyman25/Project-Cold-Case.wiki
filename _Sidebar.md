@@ -1,3 +1,11 @@
+New Pages
+- [Mechanical Progression](mechanical-progression)
+- [Knife](Knife)
+- [Mousetrap Sequence](mousetrap-sequence)
+- [Cheese](Cheese)
+- [Mousetrap](mousetrap)
+- [Strange Machine](strange-machine) (time machine)
+
 Overview
 - [Home](https://github.com/treyman25/Project-Cold-Case/wiki)
 - [Content](https://github.com/treyman25/Project-Cold-Case/wiki/Content)
@@ -7,7 +15,7 @@ Gameplay
 - [Gameplay Loop](https://github.com/treyman25/Project-Cold-Case/wiki/Gameplay-Loop)
 - [Time Traveling Mechanic](https://github.com/treyman25/Project-Cold-Case/wiki/Time-Travel-Mechanic)
 - [Movement & Interaction](https://github.com/treyman25/Project-Cold-Case/wiki/Movement-&-Interaction)
-- [Mechanical Progression](mechanical-Progression)
+- [Mechanical Progression](mechanical-progression)
 - [Monologue & Diologue](https://github.com/treyman25/Project-Cold-Case/wiki/Monologue-&-Dialogue)
 - [Level Design](https://github.com/treyman25/Project-Cold-Case/wiki/Level-Design)
 
