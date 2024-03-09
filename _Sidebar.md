@@ -1,4 +1,4 @@
-New Pages
+#### New Pages
 - [Mechanical Progression](mechanical-progression)
 - [Knife](Knife)
 - [Mousetrap Sequence](mousetrap-sequence)
