@@ -2,6 +2,7 @@
 - [Mechanical Progression](mechanical-progression)
 - [Knife](Knife)
 - [Mousetrap Sequence](mousetrap-sequence)
+- [Fridge](fridge)
 - [Cheese](Cheese)
 - [Mousetrap](mousetrap)
 - [Strange Machine](strange-machine)
