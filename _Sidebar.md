@@ -5,7 +5,7 @@
 - [Cheese](Cheese)
 - [Mousetrap](mousetrap)
 - [Strange Machine](strange-machine)
-- [Temp-page: plot-sketch](Temp-page:-plot-sketch)
+- [Temp-page: plot-sketch](https://github.com/treyman25/Project-Cold-Case/wiki/Temp-page:-plot-sketch)
 
 ***
 
