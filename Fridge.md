@@ -9,6 +9,7 @@ The fridge can be opened ajar, but not fully because the [strange machine](stran
 The fridge is opened. In the present, the fridge will be closed once again, presumably by Alex.
 
 ```
+itemID = 5
 isInspectable = true
 isMoveable = false
 isBreakable = false
