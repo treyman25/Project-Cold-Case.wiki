@@ -42,5 +42,6 @@ Objects
 - [Mousetrap](mousetrap)
 - [Strange Machine](strange-machine) (time machine)
 - [Fridge](fridge)
+- [Vase](vase)
 - [Mousetrap Sequence](mousetrap-sequence)
 <br/>
