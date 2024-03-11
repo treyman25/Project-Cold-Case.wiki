@@ -1,4 +1,4 @@
-The [mouse trap](mousetrap) is used to fix the time machine. It becomes enabled when [cheese](cheese) is moved onto it.
+The mousetrap is used to fix the time machine. It becomes enabled when [cheese](cheese) is moved onto it.
 
 ### Assets
 1. Enabled mouse trap
