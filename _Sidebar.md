@@ -41,5 +41,6 @@ Objects
 - [Cheese](Cheese)
 - [Mousetrap](mousetrap)
 - [Strange Machine](strange-machine) (time machine)
+- [Fridge](fridge)
 - [Mousetrap Sequence](mousetrap-sequence)
 <br/>
