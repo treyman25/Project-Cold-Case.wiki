@@ -1,4 +1,4 @@
-The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the [bookcase](bookcase). Under default circumstances, the lockbox will not appear in the present, stolen by the murderer. The lockbox will only appear in the present if the [vase is broken](vase#breaking).
+The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the bookcase. Under default circumstances, the lockbox will not appear in the present, stolen by the murderer. The lockbox will only appear in the present if the [vase is broken](vase#breaking).
 
 ### Assets
 1. Regular lockbox
