@@ -13,9 +13,20 @@ The mouse trap appears in the same location in the present as moved in the past.
 2. If the mouse trap is enabled off the ground, in the present the cheese will mold
 3. If the mouse trap is unenabled it will have no changes between the past and the present.
 
-### Inspecting
-Looking will result in Hunter making an observation about its presence.
-For example: "Alex must have a rat problem."
+## Inspect Text
+### Past
+Mousetrap unenabled 
+> Alex must have a rat problem
+
+Mousetrap is trigged with a killed rat
+> There's the rat... I've gotta check those wires
+
+Mousetrap is enabled off the ground
+> Stinky cheese...
+
+### Present
+Mousetrap unenabled 
+> Alex must have a rat problem
 
 ```
 objectID = 4
