@@ -28,6 +28,7 @@ Mousetrap is enabled off the ground
 Mousetrap unenabled 
 > Alex must have a rat problem
 
+## Pseudo code
 ```
 objectID = 4
 isInspectable = true
