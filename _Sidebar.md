@@ -19,6 +19,7 @@ Gameplay
 - [Mechanical Progression](mechanical-progression)
 - [Monologue & Diologue](https://github.com/treyman25/Project-Cold-Case/wiki/Monologue-&-Dialogue)
 - [Level Design](https://github.com/treyman25/Project-Cold-Case/wiki/Level-Design)
+- [HUD Elements](hud-elements)
 
 Story & Art
 - [Story](https://github.com/treyman25/Project-Cold-Case/wiki/Story)
