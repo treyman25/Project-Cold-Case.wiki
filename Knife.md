@@ -10,9 +10,12 @@ If the player moves the knife to a hidden location, then [Alex Quinn](Characters
 1. If the knife is hidden or moved to the right of the [strange machine](strange-machine), the body will be in the right corner of the room (Alex ran instead of attempted to time travel)
 2. If the knife is moved to the left of the machine, the body will be in front of the machine (he died attempting to time travel)
 
-### Inspecting
-"This was the murder weapon used to deliver the lacerations to the victim."(Present Text)
-"This is the knife that's going to be used in the murder." (Past Text) 
+## Inspect Text
+### Past
+> This is the knife that's going to be used in the murder
+
+### Present
+> This was the murder weapon used to deliver the lacerations to the victim
 
 ```
 objectID = 2
