@@ -11,8 +11,8 @@ If the player moves the knife to a hidden location, then [Alex Quinn](Characters
 2. If the knife is moved to the left of the machine, the body will be in front of the machine (he died attempting to time travel)
 
 ### Inspecting
-"This was the murder weapon used to deliver the lacerations to the victim. The blade has dulled from the extreme brutality of the crime. This won't be useful to help me with anything, unfortunate."(Present Text)
-"This is the knife that's going to be used in the murder, maybe I can change what happens or stop the murder by hiding it, but where?" (Past Text) 
+"This was the murder weapon used to deliver the lacerations to the victim."(Present Text)
+"This is the knife that's going to be used in the murder." (Past Text) 
 
 ```
 objectID = 2
