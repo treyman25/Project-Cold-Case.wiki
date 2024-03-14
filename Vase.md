@@ -11,6 +11,12 @@ The vase appears in the same location in the present as moved in the past.
 ### Breaking
 TBD
 
+## Inspect Text
+### Past
+
+### Present
+
+## Pseudo Code
 
 ```
 objectID = 7
