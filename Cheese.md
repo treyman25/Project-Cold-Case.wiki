@@ -13,9 +13,10 @@ Moving the cheese will make it susceptible to molding.
 
 ## Inspect Text
 ### Past
-"This is a nice block of fetta." 
+> This is a nice block of fetta
 ### Present
-"This isn't a nice block of fetta anymore."
+> This isn't a nice block of fetta anymore
+
 ## Pseudo Code
 
 ```
