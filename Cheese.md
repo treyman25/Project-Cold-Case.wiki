@@ -11,9 +11,16 @@ Moving the cheese will make it susceptible to molding.
 2. If the cheese is placed on the ground, it will not appear in the present (it is eaten)
 3. If the cheese is placed off the ground, it appears moldy at the spot in the present.
 
+## Inspect Text
+### Past
+
+### Present
+
+## Pseudo Code
+
 ```
 objectID = 3
-isInspectable = false
+isInspectable = true
 isInteractable = false
 isMoveable = true
 isBreakable = false
