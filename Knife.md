@@ -17,6 +17,8 @@ If the player moves the knife to a hidden location, then [Alex Quinn](Characters
 ### Present
 > This was the murder weapon used to deliver the lacerations to the victim
 
+## Pseudo Code
+
 ```
 objectID = 2
 isInspectable = true
