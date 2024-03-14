@@ -11,8 +11,8 @@ If the player moves the knife to a hidden location, then [Alex Quinn](Characters
 2. If the knife is moved to the left of the machine, the body will be in front of the machine (he died attempting to time travel)
 
 ### Inspecting
-Looking at the knife triggers a simple monologue about the knife being the murder weapon.
-Example dialogue: "This must be the knife which killed the victim. This murder is less premeditated than I thought."
+"This was the murder weapon used to deliver the lacerations to the victim. The blade has dulled from the extreme brutality of the crime. This won't be useful to help me with anything, unfortunate."(Present Text)
+"This is the knife that's going to be used in the murder, maybe I can change what happens or stop the murder by hiding it, but where?" (Past Text) 
 
 ```
 objectID = 2
