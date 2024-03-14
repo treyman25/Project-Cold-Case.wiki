@@ -8,6 +8,13 @@ The fridge can be opened ajar, but not fully because the [strange machine](stran
 ### Open
 The fridge is opened. In the present, the fridge will be closed once again, presumably by Alex.
 
+## Inspect Text
+### Past
+
+### Present
+
+## Pesuedo Code
+
 ```
 itemID = 5
 isInspectable = true
