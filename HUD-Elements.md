@@ -9,6 +9,6 @@ Upon clicking on an object, a list of actions are presented to the player along 
 <br>In the top left of the screen are three circles. After an object is interacted with, it is placed in a circle to indicate that it has counted as an [interaction](Movement-&-Interaction#interaction).
 
 ## References
-<img alt="" src="https://scientificgamer.com/blog/wp-content/uploads/2022/09/return_loom.jpg" width=500px/>
+<img alt="" src="https://scientificgamer.com/blog/wp-content/uploads/2022/09/return_loom.jpg" width=40%/>
 <br>*Return to Monkey Island (2022)*
 
