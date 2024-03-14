@@ -8,8 +8,10 @@ Pressing the button on the machine changes the game scene to the past version.
 
 ## Interact Text
 ### Past
+>
 
 ### Present
+>
 
 ## Pseudo Code
 
