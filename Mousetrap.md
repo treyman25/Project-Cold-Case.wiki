@@ -18,15 +18,15 @@ The mouse trap appears in the same location in the present as moved in the past.
 Mousetrap unenabled 
 > Alex must have a rat problem
 
+### Present
+Mousetrap unenabled 
+> Alex must have a rat problem
+
 Mousetrap is trigged with a killed rat
 > There's the rat... I've gotta check those wires
 
 Mousetrap is enabled off the ground
 > Stinky cheese...
-
-### Present
-Mousetrap unenabled 
-> Alex must have a rat problem
 
 ## Pseudo code
 ```
