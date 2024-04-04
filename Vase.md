@@ -15,9 +15,9 @@ TBD
 ### Past
 I wonder what I can do with this? 
 ### Present
-
-## Pseudo Code
 Maybe moving or breaking it will do something 
+## Pseudo Code
+
 ```
 objectID = 7
 isInspectable = true
