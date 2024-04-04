@@ -13,11 +13,11 @@ TBD
 
 ## Inspect Text
 ### Past
-
+I wonder what I can do with this? 
 ### Present
 
 ## Pseudo Code
-
+Maybe moving or breaking it will do something 
 ```
 objectID = 7
 isInspectable = true
