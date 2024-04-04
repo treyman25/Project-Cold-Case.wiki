@@ -13,9 +13,9 @@ If the player enters the correct key combo, the box will open revealing several 
 
 ## Inspect Text
 ### Past
-
+I wonder what's in here, I need to find clues
 ### Present
-
+Lets see if I know the code 
 ## Pseudo Code
 
 ```
