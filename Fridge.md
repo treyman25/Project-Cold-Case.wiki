@@ -10,9 +10,9 @@ The fridge is opened. In the present, the fridge will be closed once again, pres
 
 ## Inspect Text
 ### Past
-
+Lets see what's inside of here 
 ### Present
-
+Maybe I can use this fetta
 ## Pesuedo Code
 
 ```
