@@ -1,0 +1,1 @@
+Hunter Shields has no personal connection to the story. He is the first person to enter the house after the murder, so Alex Quinn's corpse is still at the scene. It has been tainted by a rat.
