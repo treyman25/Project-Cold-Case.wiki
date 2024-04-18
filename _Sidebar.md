@@ -44,4 +44,5 @@ Objects
 7. [Vase](vase)
 8. [Flash drive](flash-drive)
 9. [Books](books)
+10. [Printer](printer)
 <br/>
