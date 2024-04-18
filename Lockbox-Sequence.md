@@ -1,0 +1,3 @@
+The player upon completing the [mousestrap sequence](mousetrap-sequence) will gain more strength. They sweep the room for new interactions and discover that they can now break the [vase](vase) (1st interaction). In the rubble a [flash drive](flash-drive) appears. Moving this drive (2nd interaction) to the printer will print a page. This page reveals the combination of the [lockbox](lockbox). To get to the box, the player moves the [books](books) (3rd interaction) off the shelf. 
+
+At this point, all 3 interactions are spent and the player is sent back to the present. In the present they notice that the lockbox has been opened by presumably the killer.
