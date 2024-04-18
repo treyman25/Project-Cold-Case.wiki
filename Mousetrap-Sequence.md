@@ -1,4 +1,4 @@
-After clicking the [cheese](cheese) in the fridge, it can be moved (1st interaction) to the [mousetrap](mousetrap) to activate the trap (2nd interaction). So long as the mouse trap is not moved off the floor, this successfully completes the sequence. Reference the cheese and mousetrap pages to see the effects of unsuccessfully completing the sequence.
+First, the player must open the fridge (1st interaction) to find the cheese. After clicking the [cheese](cheese) in the fridge, it can be moved (2nd interaction) to the [mousetrap](mousetrap) to activate the trap. Moving the trap (3rd interaction) from the table to the floor successfully completes the sequence. Reference the cheese and mousetrap pages to see the effects of unsuccessfully completing the sequence.
 
 ## Present results
 Players will realize while investigating the scene the mouse has been eating the wires of the [strange machine](strange-machine) between the past and the present. This sequence will kill the mouse, fixing the strange machine in the present, unlocking more interactions for the player.
