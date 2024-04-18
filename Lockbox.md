@@ -8,9 +8,6 @@ The lockbox contains several documents important to understanding the story. In 
 ### Moving
 The lockbox appears in the same location in the present as moved in the past.
 
-### Unlocking
-If the player enters the correct key combo, the box will open revealing several documents. When the safe is unlocked it will not be vacant from the scene in the present. 
-
 ## Inspect Text
 ### Past / Present
 Lockbox has been opened opened already
