@@ -42,5 +42,6 @@ Objects
 - [Fridge](fridge)
 - [Lockbox](lockbox)
 - [Vase](vase)
+- [Flash drive](flash-drive)
 - [Books](books)
 <br/>
