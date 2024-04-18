@@ -10,11 +10,17 @@ The fridge is opened. In the present, the fridge will be closed once again, pres
 
 ## Inspect Text
 ### Past
-Lets see what's inside of here 
-### Present
-Maybe I can use this fetta
-## Pesuedo Code
+Any scenario
+> Sample text (e.g "Who leaves something in front of a fridge? I can't open it all the way")
 
+### Present
+Regular cases
+> Sample text (e.g "I wonder how old this fridge is?")
+
+Fridge was open in the past
+> Sample text (e.g "Alex must've shut the fridge")
+
+## Pesuedo Code
 ```
 itemID = 5
 isInspectable = true
