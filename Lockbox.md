@@ -21,7 +21,7 @@ Lockbox hasn't been opened yet
 
 ### Present
 Lockbox is open
-> Sample text and possibly an image overlay of documents
+> Sample text (eg. "the box is open... was it the killer? Why would they know his birthday?") and possibly an image overlay of documents
 
 ## Pseudo Code
 ```
