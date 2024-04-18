@@ -35,13 +35,13 @@ Design
 - [Player Impressions](https://github.com/treyman25/Project-Cold-Case/wiki/Player-Impressions)
 
 Objects
-- [Strange Machine](strange-machine) (time machine)
-- [Knife](Knife)
-- [Cheese](Cheese)
-- [Mousetrap](mousetrap)
-- [Fridge](fridge)
-- [Lockbox](lockbox)
-- [Vase](vase)
-- [Flash drive](flash-drive)
-- [Books](books)
+1. [Strange Machine](strange-machine)
+2. [Knife](Knife)
+3. [Cheese](Cheese)
+4. [Mousetrap](mousetrap)
+5. [Fridge](fridge)
+6. [Lockbox](lockbox)
+7. [Vase](vase)
+8. [Flash drive](flash-drive)
+9. [Books](books)
 <br/>
