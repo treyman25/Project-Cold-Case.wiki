@@ -1,3 +1,0 @@
-The first bit of the plot is the [mousetrap sequence](mousetrap-sequence). This unlocks the ability to break objects and the next plot point becomes available--unlocking the box with a combination lock.
-
-The lock box will always appear in the past, but up to this point, it never appeared in the present. If you destroy a vase in the past, a note with the box's combination is dropped. Using the combination, you'll read the documents yourself and reveal important information to unlock the next stage of interactions. If you leave the note on the ground, curiously, the box is found in the present. It must be that the killer got what they wanted to know.
