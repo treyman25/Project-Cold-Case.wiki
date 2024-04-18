@@ -1,4 +1,4 @@
-When the [vase](vase) is broken, a USB flash drive appears in the rubble. Moving this flash drive onto the printer will trigger a sequence where pages are printed. This object is used in the [Lockbox Sequence].
+When the [vase](vase) is broken, a USB flash drive appears in the rubble. Moving this flash drive onto the printer will trigger a sequence where pages are printed. This object is used in the [Lockbox Sequence](lockbox-sequence).
 
 ### Assets
 - Flash drive (separate sprite from rubble)
