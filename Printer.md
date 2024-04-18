@@ -10,9 +10,7 @@ No page printed
 > Sample text (e.g "just a regular printer")
 
 Page printed
-> Sample text
-
-> possibly a screen overlay of the puzzle page
+> Sample text and possibly a screen overlay of the puzzle page
 
 ## Pseudo code
 ```
