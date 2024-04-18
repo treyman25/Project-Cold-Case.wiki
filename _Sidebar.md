@@ -22,6 +22,7 @@ Gameplay
 - [Level Design](https://github.com/treyman25/Project-Cold-Case/wiki/Level-Design)
 - [HUD Elements](hud-elements)
 - [Mousetrap Sequence](mousetrap-sequence)
+- [Lockbox Sequence](lockbox-sequence)
 
 Story & Art
 - [Story](https://github.com/treyman25/Project-Cold-Case/wiki/Story)
