@@ -13,9 +13,12 @@ Moving the cheese will make it susceptible to molding.
 
 ## Inspect Text
 ### Past
-> This is a nice block of fetta
+Any scenario
+> Sample text (e.g "I never expected him to be a gruyere guy")
+
 ### Present
-> This isn't a nice block of fetta anymore
+Any scenario
+> Sample text (e.g "Not a pretty sight")
 
 ## Pseudo Code
 
