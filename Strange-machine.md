@@ -8,10 +8,15 @@ Pressing the button on the machine changes the game scene to the past version.
 
 ## Interact Text
 ### Past
-> This sent me here so lets see if it'll send me back
+Any scenario
+> Sample text (e.g "There's no option to return, but I can reset")
 
 ### Present
-> This is definitely a time machine, but how does it work?
+Regular cases
+> Sample text (e.g "what a strange machine...")
+
+Moment where the player fixed the wire
+> Sample text (e.g "Alex must have fixed this wire before he was killed")
 
 ## Pseudo Code
 
