@@ -12,10 +12,19 @@ The vase appears in the same location in the present as moved in the past.
 TBD
 
 ## Inspect Text
-### Past
-I wonder what I can do with this? 
-### Present
-Maybe moving or breaking it will do something 
+### Past / Present
+While empty
+> sample text (e.g "nothing inside the vase...")
+
+Containing [mousetrap](mousetrap)
+> sample text
+
+Containing [knife](knife)
+> sample text
+
+Containing [cheese](cheese)
+> sample text
+
 ## Pseudo Code
 
 ```
