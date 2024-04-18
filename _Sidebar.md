@@ -1,9 +1,8 @@
 ### New Pages
-- [Mechanical Progression](mechanical-progression)
-- [Temp-page: plot sketch](https://github.com/treyman25/Project-Cold-Case/wiki/Temp-page:-plot-sketch)
-- [Temp-page: level design](https://github.com/treyman25/Project-Cold-Case/wiki/Temp-Page:-Level-Design)
-- [HUD Elements](hud-elements)
+- [Lockbox Sequence](lockbox-sequence)
 - [Books](books)
+- [Flash drive](flash-drive)
+- [Printer](printer)
 
 ***
 
@@ -21,8 +20,6 @@ Gameplay
 - [Monologue & Diologue](https://github.com/treyman25/Project-Cold-Case/wiki/Monologue-&-Dialogue)
 - [Level Design](https://github.com/treyman25/Project-Cold-Case/wiki/Level-Design)
 - [HUD Elements](hud-elements)
-- [Mousetrap Sequence](mousetrap-sequence)
-- [Lockbox Sequence](lockbox-sequence)
 
 Story & Art
 - [Story](https://github.com/treyman25/Project-Cold-Case/wiki/Story)
@@ -34,6 +31,8 @@ Design
 - [MDA](https://github.com/treyman25/Project-Cold-Case/wiki/MDA-Framework)
 - [Design Principles](https://github.com/treyman25/Project-Cold-Case/wiki/Design-Principles)
 - [Player Impressions](https://github.com/treyman25/Project-Cold-Case/wiki/Player-Impressions)
+- [Mousetrap Sequence](mousetrap-sequence)
+- [Lockbox Sequence](lockbox-sequence)
 
 Objects
 1. [Strange Machine](strange-machine)
