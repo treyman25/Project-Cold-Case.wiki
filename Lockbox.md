@@ -12,12 +12,18 @@ The lockbox appears in the same location in the present as moved in the past.
 If the player enters the correct key combo, the box will open revealing several documents. When the safe is unlocked it will not be vacant from the scene in the present. 
 
 ## Inspect Text
-### Past
-I wonder what's in here, I need to find clues
-### Present
-Lets see if I know the code 
-## Pseudo Code
+### Past / Present
+Lockbox has been opened opened already
+> Sample text (e.g "I've already seen inside. I don't think I need another look")
 
+Lockbox hasn't been opened yet
+> Sample text (e.g "What could be inside? I've got to look for some clues")
+
+### Present
+Lockbox is open
+> Sample text and possibly an image overlay of documents
+
+## Pseudo Code
 ```
 objectID = 6
 isInspectable = true
