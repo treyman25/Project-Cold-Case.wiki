@@ -12,10 +12,12 @@ If the player moves the knife to a hidden location, then [Alex Quinn](Characters
 
 ## Inspect Text
 ### Past
-> This is the knife that's going to be used in the murder
+Any scenario
+> Sample text (e.g "Now that I have a closer look, this must be an antique")
 
 ### Present
-> This was the murder weapon used to deliver the lacerations to the victim
+Any scenario
+> Sample text (e.g "This must be the murder weapon")
 
 ## Pseudo Code
 
