@@ -21,6 +21,7 @@ Gameplay
 - [Monologue & Diologue](https://github.com/treyman25/Project-Cold-Case/wiki/Monologue-&-Dialogue)
 - [Level Design](https://github.com/treyman25/Project-Cold-Case/wiki/Level-Design)
 - [HUD Elements](hud-elements)
+- [Mousetrap Sequence](mousetrap-sequence)
 
 Story & Art
 - [Story](https://github.com/treyman25/Project-Cold-Case/wiki/Story)
@@ -34,13 +35,12 @@ Design
 - [Player Impressions](https://github.com/treyman25/Project-Cold-Case/wiki/Player-Impressions)
 
 Objects
+- [Strange Machine](strange-machine) (time machine)
 - [Knife](Knife)
 - [Cheese](Cheese)
 - [Mousetrap](mousetrap)
-- [Strange Machine](strange-machine) (time machine)
 - [Fridge](fridge)
 - [Lockbox](lockbox)
 - [Vase](vase)
-- [Mousetrap Sequence](mousetrap-sequence)
 - [Books](books)
 <br/>
