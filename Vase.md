@@ -14,16 +14,19 @@ TBD
 ## Inspect Text
 ### Past / Present
 While empty
-> sample text (e.g "nothing inside the vase...")
+> Sample text (e.g "nothing inside the vase...")
 
 Containing [mousetrap](mousetrap)
-> sample text
+> Sample text
 
 Containing [knife](knife)
-> sample text
+> Sample text
 
 Containing [cheese](cheese)
-> sample text
+> Sample text
+
+While shattered
+> Sample text (e.g "something was inside after all")
 
 ## Pseudo Code
 
