@@ -1,4 +1,4 @@
-The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the bookcase. After the [lockbox sequence](lockbox-sequence) when the [printer](printer) has printed a page, the box is opened by the killer in the present and leaves with the documents inside.
+The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the bookcase. After the [lockbox sequence](lockbox-sequence) when the [printer](printer) has printed a page, the box is opened by the killer in the present.
 
 ### Assets
 1. Regular lockbox
