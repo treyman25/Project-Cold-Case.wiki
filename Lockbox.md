@@ -9,7 +9,7 @@ The lockbox contains several documents important to understanding the story. In 
 The lockbox appears in the same location in the present as moved in the past.
 
 ### Opening
-In the past, the player is given the ability to open the box whenever they learn the code.
+In the past, the player is given the ability to open the box whenever they learn the code. The documents inside are missing in the present when the box remains open in the present.
 
 ## Inspect Text
 ### Past / Present
