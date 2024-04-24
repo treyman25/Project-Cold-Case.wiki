@@ -1,4 +1,4 @@
-The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the bookcase. The box is opened by the killer in the [lockbox sequence](lockbox-sequence) when the [printer](printer) has printed a page.
+The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the bookcase. After the [lockbox sequence](lockbox-sequence) when the [printer](printer) has printed a page, the box is opened by the killer in the present and leaves with the documents inside.
 
 ### Assets
 1. Regular lockbox
@@ -7,6 +7,9 @@ The lockbox contains several documents important to understanding the story. In 
 ## Interactions
 ### Moving
 The lockbox appears in the same location in the present as moved in the past.
+
+### Opening
+In the past, the player is given the ability to open the box whenever they learn the code.
 
 ## Inspect Text
 ### Past / Present
