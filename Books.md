@@ -13,7 +13,7 @@ The books have no dud actions because moving them results in the lockbox being a
 ## Inspect text
 ### Past / Present
 Books not scattered
-> Alex seems to be a book worm to the untrained eye but the mixture of time travel Sci-Fi novels is a distraction from these government documents. Alex seems to have known more than he should. 
+> Alex seems to be a book worm to the untrained eye but the mixture of time travel Sci-Fi novels is a distraction from these time travel research documents hidden within, clever Alex, but not clever enough
 
 Books scattered
 > There was clearly a struggle between Alex and his killer, if this was planned there wouldn't have been, this murder had to be a spur of the moment decision
