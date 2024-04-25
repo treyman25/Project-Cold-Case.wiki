@@ -12,7 +12,7 @@ The drive has only one successful interaction. All others result in duds.
 ## Inspect text
 ### Past / Present
 Any scenario
-> Sample text (e.g "a flash drive... must contain some information")
+> This was hidden inside the vase for one reason or another, I should place it within the printer to see what it contains
 
 ## Pseudo Code
 ```
