@@ -11,10 +11,10 @@ The lockbox appears in the same location in the present as moved in the past.
 ## Inspect Text
 ### Past / Present
 Lockbox has been opened opened already
-> Sample text (e.g "I've already seen inside. I don't think I need another look")
+> I've already read the documents and know how to implement the upgrade to the time machine
 
 Lockbox hasn't been opened yet
-> Sample text (e.g "What could be inside? I've got to look for some clues")
+> It has a code but I'm not sure what it is quite yet 
 
 ### Present
 Lockbox is open
