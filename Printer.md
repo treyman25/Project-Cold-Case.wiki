@@ -7,10 +7,10 @@ The printer can only be inspected. However, when a [flash drive](flash-drive) is
 ## Inspect text
 ### Past / Present
 No page printed
-> Sample text (e.g "just a regular printer")
+> It's a printer, nothing of note here since it doesn't look to be part of the murder 
 
 Page printed
-> Sample text and possibly a screen overlay of the puzzle page
+> Lets see what it printed
 
 ## Pseudo code
 ```
