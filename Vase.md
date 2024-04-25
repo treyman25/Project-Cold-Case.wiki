@@ -14,13 +14,13 @@ TBD
 ## Inspect Text
 ### Past / Present
 While empty
-> Sample text (e.g "nothing inside the vase...")
+> It's a nice vase but there's nothing inside
 
 Containing [mousetrap](mousetrap)
-> Sample text
+> I've placed the mousetrap in here, I don't know why, but I have
 
 Containing [knife](knife)
-> Sample text
+> Perhaps hiding the knife here will change the outcome of the murder 
 
 Containing [cheese](cheese)
 > Sample text
