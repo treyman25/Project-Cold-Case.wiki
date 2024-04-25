@@ -25,10 +25,9 @@ Containing [knife](knife)
 Containing [cheese](cheese)
 >  Maybe the smell of the gruyere will stop the murderer showing them Alex has good taste
 
-While shattered - First Time
-> Wait what was that? It seems like there's something inside the vase after all
-While shattered - Every other time 
-> There's a USB within it, perhaps I should place it in the printer and see what it holds
+While shattered
+> Wait what is that? It seems like there was something inside the vase after all
+
 
 ## Pseudo Code
 
