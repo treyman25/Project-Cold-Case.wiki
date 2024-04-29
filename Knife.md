@@ -13,11 +13,11 @@ If the player moves the knife to a hidden location, then [Alex Quinn](Characters
 ## Inspect Text
 ### Past
 Any scenario
-> Sample text (e.g "Now that I have a closer look, this must be an antique")
+> This Knife is older, looks just about as old as the fridge. Seems like Alex doesn't want to let go of days past 
 
 ### Present
 Any scenario
-> Sample text (e.g "This must be the murder weapon")
+> This knife was the murder weapon, it looks to be part of the set here. Was Alex trying to defend himself from the attacker but lost?
 
 ## Pseudo Code
 
