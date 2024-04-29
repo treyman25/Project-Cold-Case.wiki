@@ -11,14 +11,14 @@ The fridge is opened. In the present, the fridge will be closed once again, pres
 ## Inspect Text
 ### Past
 Any scenario
-> Sample text (e.g "Who leaves something in front of a fridge? I can't open it all the way")
+> This is an older fridge, the kind meant to outlive it's owner, it definitely did but it's also hard to open
 
 ### Present
 Regular cases
-> Sample text (e.g "I wonder how old this fridge is?")
+> This is a fridge from the 1980's, it's older than me but still working well and so should I
 
 Fridge was open in the past
-> Sample text (e.g "Alex must've shut the fridge")
+> Alex must've closed the fridge after my meddling. At least he cared about his electric bill
 
 ## Pesuedo Code
 ```
