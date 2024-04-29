@@ -14,11 +14,11 @@ Moving the cheese will make it susceptible to molding.
 ## Inspect Text
 ### Past
 Any scenario
-> Sample text (e.g "I never expected him to be a gruyere guy")
+> Alex had good taste in cheese judging by this nice gruyere
 
 ### Present
 Any scenario
-> Sample text (e.g "Not a pretty sight")
+> It's a shame to see it wasted but maybe I can use it to catch the rat instead of wasting it 
 
 ## Pseudo Code
 
