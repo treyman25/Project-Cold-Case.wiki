@@ -20,13 +20,13 @@ Mousetrap unenabled
 
 ### Present
 Mousetrap unenabled 
-> Alex must have a rat problem
+> It seems Alex has a rat problem, makes sense by the state of this place 
 
 Mousetrap is trigged with a killed rat
-> There's the rat... I've gotta check those wires
+> There's the rat, with it gone the wires should be fine now
 
 Mousetrap is enabled off the ground
-> Stinky cheese...
+> I should've expected this since I didn't put it on the floor. That was a waste of good guerye
 
 ## Pseudo code
 ```
