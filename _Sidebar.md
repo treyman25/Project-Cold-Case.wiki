@@ -49,4 +49,9 @@ Objects
 10. [Printer](printer)
 11. [Newspaper](newspaper)
 12. [Picture Frame](picture-frame)
+
+Environment Objects
+1. [Death Sign](death-sign)
+2. [Blood Splatter](blood-splatter)
+
 <br/>
