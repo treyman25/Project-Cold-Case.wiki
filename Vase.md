@@ -9,7 +9,10 @@ The vase has the unique property of being able to hide one item if that item is 
 The vase appears in the same location in the present as moved in the past.
 
 ### Breaking
-TBD
+Breaking the vase drops the [flash drive](flash-drive) and all other objects hidden inside. Events for objects dropped occur as if they were never in the vase (e.g Alex will die from knife because it is left in the open).
+
+The "break" interaction option is always visible to the player, but cannot be performed before the [strange machine](strange-machine) is upgraded. This is because the player is too weak in the past to destroy objects. Selecting the "break" interaction will present the following text:
+> I don't feel strong enough to break this. The machine that sent me here must have some issues
 
 ## Inspect Text
 ### Past / Present
