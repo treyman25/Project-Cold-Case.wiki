@@ -3,6 +3,8 @@
 - [Books](books)
 - [Flash drive](flash-drive)
 - [Printer](printer)
+- [Newspaper](newspaper)
+- [Picture Frame](picture-frame)
 
 ***
 
@@ -46,4 +48,5 @@ Objects
 9. [Books](books)
 10. [Printer](printer)
 11. [Newspaper](newspaper)
+12. [Picture Frame](picture-frame)
 <br/>
