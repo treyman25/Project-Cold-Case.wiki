@@ -1,5 +1,4 @@
-The knife is the typical murder weapon in the scene. It is a kitchen knife that can appear casually on a table.
-
+The knife is the typical murder weapon in the scene. It is a novelty knife that is hanging on the wall in the past.
 ### Assets
 1. Regular knife
 2. Bloody knife (nearly covered with blood on the blade, but not the handle)
