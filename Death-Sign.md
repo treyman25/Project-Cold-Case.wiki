@@ -7,3 +7,11 @@ Regular cases
 
 Knife is hidden
 > The murder still occurred even without the weapon. The autopsy says Strangulation was the cause of death. His death seems unavoidable...
+
+## Pseudo code
+```
+objectID = 13
+isInspectable = true
+isMoveable = false
+isBreakable = false
+```
