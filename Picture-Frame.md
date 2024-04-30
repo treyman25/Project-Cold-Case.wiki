@@ -11,6 +11,9 @@ If the frame is moved, it will return to the original location in the present (u
 ### Breaking
 If broken, the frame will remain where it is shattered in the present.
 
+If the machine has not been upgraded, the following text will appear instead of the object breaking:
+> I don't feel strong enough to break this. The machine that sent me here must have some issues
+
 ## Inspect text
 ### Past / Present
 Frame is not broken
