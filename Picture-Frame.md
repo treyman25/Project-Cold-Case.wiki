@@ -21,3 +21,11 @@ Frame is broken
 
 After the lockbox has been inspected
 > It's hard to look at this photo the same now. The family must've died that day.
+
+## Pseudo code
+```
+objectID = 12
+isInspectable = true
+isMoveable = true
+isBreakable = true
+```
