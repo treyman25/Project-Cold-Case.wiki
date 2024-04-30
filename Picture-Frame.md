@@ -1,4 +1,4 @@
-
+The picture frame can be inspected to show a family picture of Alex's. A date is written on the photo which is used in the cipher printed by the [printer](printer). After opening the [lockbox](lockbox), thanks to this information, it is learned that the date is the death of the family and the same day the photo was taken.
 
 ## Assets
 1. Regular picture frame
@@ -18,3 +18,6 @@ Frame is not broken
 
 Frame is broken
 > Not the first shattered family picture I've seen. This could curse me.
+
+After the lockbox has been inspected
+> It's hard to look at this photo the same now. The family must've died that day.
