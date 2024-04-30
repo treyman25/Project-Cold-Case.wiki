@@ -5,6 +5,7 @@
 - [Printer](printer)
 - [Newspaper](newspaper)
 - [Picture Frame](picture-frame)
+- [Death Sign](death-sign)
 
 ***
 
@@ -49,9 +50,5 @@ Objects
 10. [Printer](printer)
 11. [Newspaper](newspaper)
 12. [Picture Frame](picture-frame)
-
-Environment Objects
-1. [Death Sign](death-sign)
-2. [Blood Splatter](blood-splatter)
-
+13. [Death Sign](death-sign)
 <br/>
