@@ -1,4 +1,5 @@
-The knife is the typical murder weapon in the scene. It is a novelty knife that is hanging on the wall in the past.
+The knife is the typical murder weapon in the scene. It is a novelty knife that is hanging on the wall in the past. Interacting with the knife may change how Alex dies in the present.
+
 ### Assets
 1. Regular knife
 2. Bloody knife (nearly covered with blood on the blade, but not the handle)
