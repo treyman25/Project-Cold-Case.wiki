@@ -1,11 +1,11 @@
 ### New Pages
-- [Lockbox Sequence](lockbox-sequence)
 - [Books](books)
 - [Flash drive](flash-drive)
 - [Printer](printer)
 - [Newspaper](newspaper)
 - [Picture Frame](picture-frame)
 - [Death Sign](death-sign)
+- [Chair](chair)
 
 ***
 
@@ -51,4 +51,5 @@ Objects
 11. [Newspaper](newspaper)
 12. [Picture Frame](picture-frame)
 13. [Death Sign](death-sign)
+14. [Chair](Chair)
 <br/>
