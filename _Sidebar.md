@@ -5,7 +5,7 @@
 - [Sink](sink)
 - [Dumbbell](dumbbell)
 
-### Recently updated Pages
+### Recently Updated Pages
 - [Knife](knife)
 - [Death Sign](death-sign)
 
