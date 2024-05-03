@@ -8,6 +8,7 @@
 - [Chair](chair)
 - [Pickle Jar](pickle-jar)
 - [Cabinet](cabinet)
+- [Sink](sink)
 
 ***
 
