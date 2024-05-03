@@ -14,7 +14,7 @@ Regular cases
 > This is Alex's only furniture. He must sleep at the desk.
 
 Broken chair
-> This chair isn't as sturdy as I thought.
+> It's nice to destroy something with no consequences.
 
 ## Pseudo code
 ```
