@@ -10,7 +10,7 @@ The jar will appear in the same location from past to present.
 ## Inspect text
 ### Past / Present
 All cases
-> There's no pickles inside, just juice. What could this mean?
+> There are no pickles inside, just juice. What could this mean?
 
 ## Pseudo code
 ```
