@@ -5,7 +5,7 @@ The cabinet is by default closed. It may contain items inside.
 2. Cabinet open
 
 ## Interactions
-### Opening/Closing
+### Toggling Open
 The player can use an action to toggle the cabinet open or closed. It will remain open or closed from past to present.
 
 ## Inspect text
