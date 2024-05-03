@@ -5,7 +5,7 @@ Interacting with the newspaper is a dud action, but inspecting it results in fla
 
 ## Interactions
 ### Moving
-The newspaper will appear in the present wherever it is moved to.
+The newspaper will appear in the same location from past to present.
 
 ## Inspect Text
 ### Past
