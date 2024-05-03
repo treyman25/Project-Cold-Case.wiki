@@ -6,6 +6,8 @@
 - [Picture Frame](picture-frame)
 - [Death Sign](death-sign)
 - [Chair](chair)
+- [Pickle Jar](pickle-jar)
+- [Cabinet](cabinet)
 
 ***
 
@@ -54,4 +56,5 @@ Objects
 14. [Chair](Chair)
 15. [Pickle Jar](pickle-jar)
 16. [Cabinet](cabinet)
+17. [Dumbbell](dumbbell)
 <br/>
