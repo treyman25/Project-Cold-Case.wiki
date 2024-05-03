@@ -7,7 +7,7 @@ The knife is the typical murder weapon in the scene. It is a novelty knife that 
 ## Interactions
 ### Moving
 The knife can be moved to the [vase](vase) to hide it.
-1. If not hidden, then the knife will appear next to the [death sign](death-sign) in the present.
+1. If not hidden, then the knife will appear bloody next to the [death sign](death-sign) in the present.
 2. If the player moves the knife to a hidden location, then Alex will be killed with the dumbbell.
 
 ## Inspect Text
