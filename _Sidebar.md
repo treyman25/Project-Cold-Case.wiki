@@ -53,4 +53,5 @@ Objects
 13. [Death Sign](death-sign)
 14. [Chair](Chair)
 15. [Pickle Jar](pickle-jar)
+16. [Cabinet](cabinet)
 <br/>
