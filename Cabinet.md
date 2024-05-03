@@ -13,6 +13,7 @@ The player can use an action to toggle the cabinet open or closed. It will remai
 All cases
 > This cabinet doesn't look frequently used.
 
+## Pseudo code
 ```
 id = 16
 isInspectable = true
