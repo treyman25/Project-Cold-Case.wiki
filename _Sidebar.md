@@ -8,6 +8,7 @@
 ### Recently Updated Pages
 - [Knife](knife)
 - [Death Sign](death-sign)
+- [Lockbox](lockbox)
 
 ***
 
