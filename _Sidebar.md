@@ -58,4 +58,5 @@ Objects
 15. [Pickle Jar](pickle-jar)
 16. [Cabinet](cabinet)
 17. [Dumbbell](dumbbell)
+18. [Sink](sink)
 <br/>
