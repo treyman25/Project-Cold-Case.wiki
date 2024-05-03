@@ -1,29 +1,28 @@
-The lockbox contains several documents important to understanding the story. In the past it is found on a shelf of the bookcase. After the [lockbox sequence](lockbox-sequence) when the [printer](printer) has printed a page, the box is opened by the killer in the present.
+The lockbox contains several documents important to understanding the story. In the past, it is found on the shelf of the bookcase behind books. In the present, it is missing from the scene, taken by the killer. The player can open the box in the past after learning the code.
 
 ### Assets
 1. Regular lockbox
 2. Opened lockbox
 
 ## Interactions
-### Moving
-The lockbox appears in the same location in the present as moved in the past.
+### Opening
+The player can open the box in the past when Hunter knows the code. To learn the code they must have inspected the printed page after inspecting the [picture frame](picture-frame). In the present, the lockbox will be missing regardless of whether it was opened or not.
 
 ## Inspect Text
 ### Past / Present
-Lockbox has been opened opened already
-> I've already read the documents and know how to implement the upgrade to the time machine
-
 Lockbox hasn't been opened yet
 > It has a code but I'm not sure what it is quite yet 
 
 ### Present
 Lockbox is open
-> Sample text (eg. "the box is open... was it the killer? Why would they know his birthday?") and possibly an image overlay of documents
+> Sample text (e.g The combination worked! What has Alex been hiding?)
+  
+> Included is an image overlay of documents
 
 ## Pseudo Code
 ```
 objectID = 6
 isInspectable = true
-isMoveable = true
+isMoveable = false
 isBreakable = false
 ```
