@@ -18,7 +18,7 @@ Regular cases
 
 ### Present
 Bloody dumbbell
-> Sample text (e.g A hidden doesn't stop the crime...what if I hide the dumbbell too?)
+> Sample text (e.g Judging by the blood, a dumbbell must've been the second-best murder weapon)
 
 ## Pseudo Code
 ```
