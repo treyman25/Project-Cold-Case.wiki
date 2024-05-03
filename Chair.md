@@ -18,7 +18,7 @@ Broken chair
 
 ## Pseudo code
 ```
-id = 13
+id = 14
 isInspectable = true
 isMoveable = true
 isBreakable = true
