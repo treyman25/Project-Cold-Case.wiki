@@ -1,14 +1,13 @@
 ### New Pages
-- [Books](books)
-- [Flash drive](flash-drive)
-- [Printer](printer)
-- [Newspaper](newspaper)
-- [Picture Frame](picture-frame)
-- [Death Sign](death-sign)
 - [Chair](chair)
 - [Pickle Jar](pickle-jar)
 - [Cabinet](cabinet)
 - [Sink](sink)
+- [Dumbbell](dumbbell)
+
+### Recently updated Pages
+- [Knife](knife)
+- [Death Sign](death-sign)
 
 ***
 
