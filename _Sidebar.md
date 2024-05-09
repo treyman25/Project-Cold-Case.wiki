@@ -5,6 +5,8 @@
 - [Sink](sink)
 - [Dumbbell](dumbbell)
 - [Toy Robot](toy-robot)
+- [Gear sequence](gear-sequence)
+- [Gear](gear)
 
 ### Recently Updated Pages
 - [Knife](knife)
@@ -63,4 +65,5 @@ Objects
 17. [Dumbbell](dumbbell)
 18. [Sink](sink)
 19. [Toy Robot](toy-robot)
+20. [Gear](gear)
 <br/>
