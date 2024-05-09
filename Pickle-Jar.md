@@ -1,4 +1,4 @@
-Interacting with the newspaper is a dud action, but inspecting it results in flavor text about Alex's character.
+Interacting with the pickle jar is a dud action, but inspecting it results in flavor text about Alex's character.
 
 ## Assets
 1. Pickle Jar
