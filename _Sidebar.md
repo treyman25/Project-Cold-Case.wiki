@@ -4,6 +4,7 @@
 - [Cabinet](cabinet)
 - [Sink](sink)
 - [Dumbbell](dumbbell)
+- [Toy Robot](toy-robot)
 
 ### Recently Updated Pages
 - [Knife](knife)
