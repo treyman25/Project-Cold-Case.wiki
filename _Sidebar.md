@@ -7,6 +7,7 @@
 - [Toy Robot](toy-robot)
 - [Gear sequence](gear-sequence)
 - [Gear](gear)
+- [Wires](wires)
 
 ### Recently Updated Pages
 - [Knife](knife)
@@ -66,4 +67,5 @@ Objects
 18. [Sink](sink)
 19. [Toy Robot](toy-robot)
 20. [Gear](gear)
+21. [Wires](wires)
 <br/>
