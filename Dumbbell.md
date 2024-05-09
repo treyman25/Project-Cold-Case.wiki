@@ -11,6 +11,8 @@ The dumbbell can only be hidden in the [cabinet] since it is too large to fit in
 2. If the knife *is* hidden, then the dumbbell will appear bloody next to the [death sign](death-sign) in the present.
 3. If *both* the knife and the dumbbell are hidden, Alex will be strangled. There will be no blood texture in the scene.
 
+Following the [lockbox sequence](lockbox-sequence), the player can move the dumbbell on top of the [strange machine](strange-machine) to shatter the crystal and expose the inside of the machine.
+
 ## Inspect Text
 ### Past / Present
 Regular cases
