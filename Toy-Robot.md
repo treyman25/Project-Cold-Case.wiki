@@ -17,7 +17,7 @@ Regular cases
 > It's a kid's toy... interesting.
 
 Broken robot
-> I'm sorry, but you have something I need to solve this case
+> I'm sorry, but you have something I need to solve this case.
 
 ## Pseudo code
 ```
