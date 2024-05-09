@@ -6,7 +6,7 @@
 ### Pressing button
 Pressing the button on the machine changes the game scene to the past version.
 
-## Interact Text
+## Inspect Text
 ### Past
 Any scenario
 > I've got no option to return to the present without acting. However I can reset things to how they were when I first got here
