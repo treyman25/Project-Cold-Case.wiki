@@ -1,4 +1,4 @@
-The strange machine is the most essential object in the game. It is the only object that can be interacted with in the present. Activating it will send the player to the past. If they are already in the past, the scene will be reset. Interacting with the machine when the conditions are right (the [gear sequence](gear-sequence)) will trigger the ending of the game.
+The strange machine is the most essential object in the game. Interacting with the machine allows the player to time travel.
 
 ## Assets
 1. Regular time machine
@@ -6,7 +6,9 @@ The strange machine is the most essential object in the game. It is the only obj
 
 ## Interactions
 ### Pressing button
-Pressing the button on the machine changes the game scene to the past version. If the machine is pressed when it is broken and a [gear] is inside, it will send the player to the time of the murder.
+Pressing the button on the machine changes the game scene to the past version. Pressing it in the past will reset the scene.
+
+Under the right condition (the machine is broken with the [dumbbell](dumbbell) and a [gear](gear) is inside) pressing the button will send the player to the time of the murder, triggering the game's ending
 
 ## Inspect Text
 ### Past
