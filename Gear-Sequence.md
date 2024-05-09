@@ -1,3 +1,3 @@
 Completing the gear sequence triggers the ending of the game. Players can only start the sequence after reading from the [lockbox](lockbox) because the documents inside explain the process. The player starts by moving the [dumbbell](dumbbell) above the [strange machine](strange-machine). The crystal is broken and a panel falls revealing the inside of the machine. Next, the player must destroy the [toy robot](toy-robot). The [gear](gear) dropped by the robot can be placed inside the machine to upgrade it fully. 
 
-This third action will send the player to the present where the machine can be activated one more time to be sent to the moment of the crime.
+After the third action, the player will be sent to the present. At this point, the machine can be activated for the final time to be sent to the moment of the crime.
