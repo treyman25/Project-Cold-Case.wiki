@@ -3,7 +3,6 @@
 - [Pickle Jar](pickle-jar)
 - [Cabinet](cabinet)
 - [Sink](sink)
-- [Dumbbell](dumbbell)
 - [Toy Robot](toy-robot)
 - [Gear sequence](gear-sequence)
 - [Gear](gear)
@@ -15,6 +14,7 @@
 - [Lockbox](lockbox)
 - [Story](story)
 - [Strange Machine](strange-machine)
+- [Dumbbell](dumbbell)
 
 ***
 
