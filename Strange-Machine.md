@@ -6,7 +6,7 @@ The strange machine is the most essential object in the game. It is the only obj
 
 ## Interactions
 ### Pressing button
-Pressing the button on the machine changes the game scene to the past version. If the machine is pressed when it is broken and a gear is inside, it will send the player to the time of the murder.
+Pressing the button on the machine changes the game scene to the past version. If the machine is pressed when it is broken and a [gear] is inside, it will send the player to the time of the murder.
 
 ## Inspect Text
 ### Past
