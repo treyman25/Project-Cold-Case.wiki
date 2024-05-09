@@ -60,4 +60,5 @@ Objects
 16. [Cabinet](cabinet)
 17. [Dumbbell](dumbbell)
 18. [Sink](sink)
+19. [Toy Robot](toy-robot)
 <br/>
