@@ -41,6 +41,7 @@ Design
 - [Player Impressions](https://github.com/treyman25/Project-Cold-Case/wiki/Player-Impressions)
 - [Mousetrap Sequence](mousetrap-sequence)
 - [Lockbox Sequence](lockbox-sequence)
+- [Gear Sequence](gear-sequence)
 
 Objects
 1. [Strange Machine](strange-machine)
