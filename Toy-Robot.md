@@ -14,7 +14,7 @@ Breaking the robot drops the [gear](gear). It will appear the same in the presen
 ## Inspect Text
 ### Past / Present
 Regular cases
-> It's a toy robot, that looks similar to the one in the picture
+> It's a kid's toy... interesting.
 
 Broken robot
 > I'm sorry, but you have something I need to solve this case
