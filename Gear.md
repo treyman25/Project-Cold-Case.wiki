@@ -1,0 +1,1 @@
+The gear is dropped by the [toy robot](toy-robot). Moving the gear inside the [strange machine](strange-machine) is the final action to complete the [gear sequence](gear-sequence).
