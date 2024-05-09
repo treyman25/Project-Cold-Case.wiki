@@ -1,4 +1,4 @@
-The strange machine is the most essential object in the game. Interacting with the machine allows the player to time travel.
+The strange machine is the most essential object in the game. Interacting with the machine allows the player to time travel. After following the [gear sequence](gear-sequence), the player can trigger the game's ending.
 
 ## Assets
 1. Regular time machine
