@@ -6,7 +6,7 @@ The dumbbell is the secondary murder weapon in the scene. Alex can only be kille
 
 ## Interactions
 ### Moving
-The dumbbell can only be hidden in the [cabinet] since it is too large to fit in the vase.
+The dumbbell can only be hidden in the [cabinet](cabinet) since it is too large to fit in the vase.
 1. If the knife is *not* hidden, the dumbbell will remain in the same position from past to present.
 2. If the knife *is* hidden, then the dumbbell will appear bloody next to the [death sign](death-sign) in the present.
 3. If *both* the knife and the dumbbell are hidden, Alex will be strangled. There will be no blood texture in the scene.
