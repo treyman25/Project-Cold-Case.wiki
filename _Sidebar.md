@@ -14,6 +14,7 @@
 - [Death Sign](death-sign)
 - [Lockbox](lockbox)
 - [Story](story)
+- [Strange Machine](strange-machine)
 
 ***
 
