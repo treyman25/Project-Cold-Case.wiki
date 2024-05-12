@@ -22,11 +22,11 @@ Crystal broken
 Regular cases
 > I have to find out the meaning of this machine
 
-The gear is placed inside
-> I can set the machine to the time of the murder. There's no returning now.
-
 First time in scene
 > This is a peculiar machine, I wonder what it does and why it's the centerpiece of the room
+
+The gear is placed inside
+> I can set the machine to the time of the murder. There's no returning now.
 
 ## Pseudo Code
 ```
