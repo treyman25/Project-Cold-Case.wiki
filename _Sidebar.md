@@ -38,6 +38,7 @@ Story & Art
 - [Character](https://github.com/treyman25/Project-Cold-Case/wiki/Characters)
 - [Perspective](https://github.com/treyman25/Project-Cold-Case/wiki/Perspective)
 - [Sound Design](https://github.com/treyman25/Project-Cold-Case/wiki/Sound-&-Music)
+- [Event Text](event-text)
 
 Design
 - [MDA](https://github.com/treyman25/Project-Cold-Case/wiki/MDA-Framework)
