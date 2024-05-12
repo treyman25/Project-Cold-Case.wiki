@@ -15,9 +15,15 @@ Under the right condition (the machine is broken with the [dumbbell](dumbbell) a
 Any scenario
 > I've got no option to return to the present without acting. However, I can reset things to how they were when I first got here
 
+Crystal broken
+> The front panel fell off from the force of the demo. Looking inside it seems I need a gear like in the diagram I saw.
+
 ### Present
 Regular cases
 > I have to find out the meaning of this machine
+
+The gear is placed inside
+> I can set the machine to the time of the murder. There's no returning now.
 
 First time in scene
 > This is a peculiar machine, I wonder what it does and why it's the centerpiece of the room
