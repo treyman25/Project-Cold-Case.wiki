@@ -6,11 +6,10 @@ Regular cases
 > This note must have been left in the initial investigation. Autopsy shows the victim was stabbed in the heart. His organs were disheveled by what seems to be a rat.
 
 Rat killed
-> Sample text (e.g Alex's autopsy is different. There was only a stab wound. It must've been the rat after all)
+> The autopsy has changed, his organs weren't tampered with so the rat must've been the culprit... We all ger hungry I suppose. 
 
 [Knife](knife) is hidden
-> Sample text (e.g Hiding the knife doesn't stop the crime...what if I hide the dumbbell too?)
-
+> I hid the knife but he died from blunt force trauma caused by the dumbbell, maybe I need to hide both of them to save him. 
 Knife and [Dumbbell](dumbbell) are hidden
 > The murder still occurred even without a weapon. The autopsy says strangulation was the cause of death. Alex's death seems unavoidable...
 
