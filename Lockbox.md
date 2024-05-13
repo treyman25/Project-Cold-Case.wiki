@@ -15,7 +15,7 @@ Lockbox hasn't been opened yet
 
 ### Present
 Lockbox is open
-> Sample text (e.g The combination worked! What has Alex been hiding?)
+> The code worked, let's see what Alex was hiding. 
   
 > Included is an image overlay of documents
 
