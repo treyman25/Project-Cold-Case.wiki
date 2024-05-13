@@ -19,7 +19,7 @@ Regular cases
 > Based on the case file this being here is out of character for Alex. 
 ### Present
 Bloody dumbbell
-> Based on the blood this must've been the best solution without the knife, I guess his death is inevitable. 
+> Based on the blood this must've been the best solution without the knife, let's see if I can still save him.
 
 ## Pseudo Code
 ```
