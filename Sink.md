@@ -12,11 +12,11 @@ The player can use an action to turn on the faucet (switching to the water-flowi
 ## Inspect text
 ### Past / present
 Regular cases
-> Sample text (e.g this sink looks functional)
+> It's a functional sink, without blood however, that means the killer didn't use it to cover their tracks.
 
 ### Present
 Moldy sink
-> Sample text (e.g since the scene isn't flooded, Alex must've turned it off. I'll bet he saw his murder coming since he's in hiding, but maybe he expected to survive it)
+> It's molded, does that mean Alex knew someone was coming for him? Did he plan to survive the attack but was caught off guard?  
 
 ## Pseudo code
 ```
