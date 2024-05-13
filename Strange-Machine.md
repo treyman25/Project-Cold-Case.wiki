@@ -16,7 +16,7 @@ Any scenario
 > I've got no option to return to the present without acting. However, I can reset things to how they were when I first got here
 
 Crystal broken
-> The front panel fell off from the force of the demo. Looking inside it seems I need a gear like in the diagram I saw.
+> The front panel fell off from the force of the dumbbell. Looking inside it seems I need a gear like in the diagram I saw.
 
 ### Present
 Regular cases
