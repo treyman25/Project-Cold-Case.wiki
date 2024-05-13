@@ -16,11 +16,10 @@ Following the [lockbox sequence](lockbox-sequence), the player can move the dumb
 ## Inspect Text
 ### Past / Present
 Regular cases
-> Sample text (e.g A dumbbell feels out of character for Alex)
-
+> Based on the case file this being here is out of character for Alex. 
 ### Present
 Bloody dumbbell
-> Sample text (e.g Judging by the blood, a dumbbell must've been the second-best murder weapon)
+> Based on the blood this must've been the best solution without the knife, I guess his death is inevitable. 
 
 ## Pseudo Code
 ```
